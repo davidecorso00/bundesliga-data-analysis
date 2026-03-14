@@ -1,0 +1,14 @@
+# Data
+*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
