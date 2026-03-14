@@ -52,11 +52,10 @@ jupyter notebook bundesliga.ipynb
 
 ```
 ├── bundesliga.ipynb        # Main analysis notebook
-├── docs/
-│   └── presentation.pdf    # Project presentation slides
+├── BundesligaCSV.csv       # Dataset (14,000+ matches, 1963–2009)
+└── docs/
+    └── presentation.pdf    # Project presentation slides
 ```
-
-> **Note:** The dataset CSV is not included in this repo. It can be found on [Kaggle](https://www.kaggle.com/) by searching "Bundesliga dataset".
 
 ## License
 
